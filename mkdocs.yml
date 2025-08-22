@@ -1,0 +1,22 @@
+
+site_name: "Syed Usman Ahmed | Data Scientist Portfolio"
+site_description: "Portfolio of Syed Usman Ahmed - Data Scientist | Analyst | Problem Solver"
+
+theme:
+  name: material
+
+   # best theme for portfolio (pip install mkdocs-material)
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - search.suggest
+
+nav:
+  - Home: index.md
+  - Projects: projects.md
+  - Skills: skills.md
+  - Resume: resume.md
+  - About Me: about.md
+  - Contact: contact.md
+
